@@ -61,6 +61,10 @@
     "cross-spawn": "7.1.0",
     "vitest": {
       "tinypool": "^2.1.2"
-    }
+    },
+    "browserslist": "4.28.7",
+    "flatted": "3.4.2",
+    "js-yaml": "4.3.2",
+    "rollup": "4.59.0"
   }
 }
