@@ -88,8 +88,8 @@
     "testEnvironment": "node"
   },
   "overrides": {
-    "ws": "8.21.0",
-    "engine.io": "6.6.10",
+    "ws": "8.23.0",
+    "engine.io": "6.6.12",
     "path-to-regexp": "0.1.13",
     "validator": "13.15.22",
     "minimatch": "9.0.7",
