@@ -89,7 +89,7 @@
   },
   "overrides": {
     "ws": "8.23.0",
-    "engine.io": "6.6.12",
+    "engine.io": "6.6.13",
     "path-to-regexp": "0.1.13",
     "validator": "13.15.22",
     "minimatch": "9.0.7",
@@ -102,6 +102,6 @@
     "@nestjs/platform-express": {
       "multer": "2.5.0"
     },
-    "cross-spawn": "7.1.0"
+    "cross-spawn": "7.1.1"
   }
 }
