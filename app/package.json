@@ -58,7 +58,7 @@
     "socket.io-parser": "4.2.7",
     "glob": "10.5.0",
     "brace-expansion": "5.0.13",
-    "cross-spawn": "7.1.0",
+    "cross-spawn": "7.1.1",
     "vitest": {
       "tinypool": "^2.1.2"
     },
